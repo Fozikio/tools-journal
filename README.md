@@ -1,7 +1,7 @@
 # @fozikio/tools-journal
 
 > **Built into cortex-engine v1.0.0+**
-> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core — no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
+> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core â€” no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
 
 
 Journal plugin for cortex-engine. Write and read reflective journal entries keyed by date, with theme, mood, and evolution tracking.
@@ -21,19 +21,13 @@ npm install @fozikio/tools-journal
 
 ## Usage
 
+List the package under `plugins` in your cortex config (`.fozikio/agent.yaml`, or `.fozikio/config.yaml` if you have no `agent.yaml`). The engine imports it and registers its tools:
+
 ```yaml
-# cortex-engine config
-plugins:
-  - package: "@fozikio/tools-journal"
-```
-
-```typescript
-import journalPlugin from "@fozikio/tools-journal";
-import { CortexEngine } from "@fozikio/cortex-engine";
-
-const engine = new CortexEngine({
-  plugins: [journalPlugin],
-});
+cortex:
+  store: sqlite
+  plugins:
+    - "@fozikio/tools-journal"
 ```
 
 ## Documentation
